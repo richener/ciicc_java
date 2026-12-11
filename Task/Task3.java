@@ -1,5 +1,3 @@
-package ciicc_java.Task;
-
 public class Task3 {
     public static void main(String[] args) {
         // Change the variable of the first section, so that each if statement resolves as true
