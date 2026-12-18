@@ -8,7 +8,7 @@ public class Task3 {
 
         boolean b1 = a == b;
         boolean b2 = d.equals(b + "!");
-        boolean b3 = !c.equals(b);
+        boolean b3 = !c.equals(a);
         // System.out.println("a: " + a );
         // System.out.println("b: " + b );
         // System.out.println("c: " + c );
