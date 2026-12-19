@@ -1,5 +1,3 @@
-package ciicc_java.Task;
-
 public class Task1 {
     /** 
  * The HelloWorldApp class implements an application that
